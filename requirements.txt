@@ -1,4 +1,5 @@
 playwright==1.65.0
 pytest-playwright==0.10.0
+requests>=2.32.0
 pytest-xdist>=3.5.0
 pytest-xprocess==1.0.2
