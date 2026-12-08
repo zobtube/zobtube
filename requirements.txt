@@ -1,4 +1,4 @@
-playwright==1.65.2
+playwright==1.65.3
 pytest-playwright==0.10.0
 requests>=2.32.0
 pytest-xdist>=3.5.0
